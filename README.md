@@ -34,3 +34,6 @@ Clone the repo and run `./gradlew build`.
 
 ## Bugs and Suggestions
 Use the [issue tracker](https://github.com/DeveloperForMinecraft/DownloaderMenus/issues). The more details, the better.
+
+## License
+MIT
